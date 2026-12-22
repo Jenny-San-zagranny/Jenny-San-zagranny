@@ -13,7 +13,7 @@ I like Bunnies hehwhewhehwehwehweh
 -                            I am a Sensitive person sadly 
 -                            I am Omnisexual hshshhahhahhah</dl>
 
-![gif alt](https://github.com/Jenny-San-zagranny/Test-okok/blob/d9f70d75ac62ac2d035b12113b4f5e15ea20300d/download.gif)
+![gif alt](https://github.com/Jenny-San-zagranny/Jenny-San-zagranny/blob/6564b7d91176d613e75ec183bb78fc09b64b43fe/ENA.jpg)
 
 <div align="center"> 
                 <img src="𝕊𝕠/𝕤𝕡 𝟠𝟟𝟜"
