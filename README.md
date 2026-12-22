@@ -8,10 +8,12 @@ I like Bunnies hehwhewhehwehwehweh
 
 <dl>Ello!! Feel free to chat i am mostly afk or doomscrolling err..</dl>
 </dl>Fandoms:- PJSK, CRK, DRP, RGV, ALNST, TADC, DW, Trypolgy (Idk if thats even a fandom-), DDLC, And a lot more idk </dL>
+
 <dl>𝚙𝚛𝚗𝚜: 𝚂𝚑𝚎/𝚝𝚑𝚎𝚢</dl>
-<dl>:pushpin: :exclamation:  Im a minor so +18 iwc
--                            I am a Sensitive person sadly 
--                            I am Omnisexual hshshhahhahhah</dl>
+
+<dl>:pushpin: :exclamation: Im a minor so +18 iwc</dl>
+<dl>                           I am a Sensitive person sadly</dl>
+<dl>                           I am Omnisexual hshshhahhahhah</dl>
 
 ![gif alt](https://github.com/Jenny-San-zagranny/Jenny-San-zagranny/blob/6564b7d91176d613e75ec183bb78fc09b64b43fe/ENA.jpg)
 
