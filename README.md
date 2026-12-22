@@ -18,7 +18,7 @@ I like Bunnies hehwhewhehwehwehweh
 ![gif alt](https://github.com/Jenny-San-zagranny/Jenny-San-zagranny/blob/6564b7d91176d613e75ec183bb78fc09b64b43fe/ENA.jpg)
 
 <div align="center"> 
-                <img src="𝕊𝕠/𝕤𝕡 𝟠𝟟𝟜"
+                <img src="https://github.com/Jenny-San-zagranny/Jenny-San-zagranny/blob/611493ab4153b575f7c5f7e67d6ea507a6530e45/Tritype%20wow.png"
 </div>
 
 <!--
