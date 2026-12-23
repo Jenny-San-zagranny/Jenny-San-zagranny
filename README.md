@@ -17,8 +17,8 @@ I like Bunnies hehwhewhehwehwehweh
 
 ![gif alt](https://github.com/Jenny-San-zagranny/Jenny-San-zagranny/blob/6564b7d91176d613e75ec183bb78fc09b64b43fe/ENA.jpg)
 
-<dl>Holy shit im Christian</dl>
-<dl>Sp/So 847</dl>
+<dl>    Holy shit im Christian ⋆♱ ⠀</dl>
+<h2> Sp/So 847⬎ </h2>
 
 <div align="center"> 
                 <img src="https://github.com/Jenny-San-zagranny/Jenny-San-zagranny/blob/611493ab4153b575f7c5f7e67d6ea507a6530e45/Tritype%20wow.png"
