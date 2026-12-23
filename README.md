@@ -6,8 +6,9 @@ I like Bunnies hehwhewhehwehwehweh
 
 ![gif alt](https://github.com/Jenny-San-zagranny/Test-okok/blob/d9f70d75ac62ac2d035b12113b4f5e15ea20300d/download.gif)
 
-<dl>Ello!! Feel free to chat i am mostly afk or doomscrolling err..</dl>
-</dl>Fandoms:- PJSK, CRK, DRP, RGV, ALNST, TADC, DW, Trypolgy (Idk if thats even a fandom-), DDLC, KNY, SLP And a lot more idk </dL>
+<H2><dl>Ello!! Feel free to chat i am mostly afk or doomscrolling err..</dl>
+<dl>Fandoms:- PJSK, CRK, DRP, RGV, ALNST, TADC, DW, Trypolgy (Idk if thats even a fandom-), DDLC, KNY, SLP And a lot more idk </dl>
+<dl>I PLAY THE GUITAR AWH YEAHHH!!! ִ🎸་༘࿐𝄞𝄢℘ </dl></H2>
 
 <dl>𝚙𝚛𝚗𝚜: 𝚂𝚑𝚎/𝚝𝚑𝚎𝚢</dl>
 
@@ -15,7 +16,7 @@ I like Bunnies hehwhewhehwehwehweh
 <dl>                           I am a Sensitive person sadly</dl>
 <dl>                           I am Omnisexual hshshhahhahhah</dl>
 
-![gif alt](https://github.com/Jenny-San-zagranny/Jenny-San-zagranny/blob/6564b7d91176d613e75ec183bb78fc09b64b43fe/ENA.jpg)
+![image alt](https://github.com/Jenny-San-zagranny/Jenny-San-zagranny/blob/6564b7d91176d613e75ec183bb78fc09b64b43fe/ENA.jpg)
 
 <dl>    Holy shit im Christian ⋆♱ ⠀</dl>
 <h2> Sp/So 847⬎ </h2>
@@ -24,17 +25,9 @@ I like Bunnies hehwhewhehwehwehweh
                 <img src="https://github.com/Jenny-San-zagranny/Jenny-San-zagranny/blob/611493ab4153b575f7c5f7e67d6ea507a6530e45/Tritype%20wow.png"
 </div>
 
-<!--
-**Jenny-San-zagranny/Jenny-San-zagranny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  
+<H1>IM THE SUN . ݁ ࿔‧ ˚☀︎｡⋆ </H1>
 
-Here are some ideas to get you started:
+![image alt](https://github.com/Jenny-San-zagranny/Jenny-San-zagranny/blob/c0e0291f3c8b98d48efdb194b94506bb563c5299/Sun..jpg)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h1> ── ⋆⋅𖤓⋅⋆ ──── ⋆⋅𖤓⋅⋆ ──── ⋆⋅𖤓⋅⋆ ──── ⋆⋅𖤓⋅⋆ ──── ⋆⋅𖤓⋅⋆ ── ⋆⋅𖤓⋅⋆ ──── ⋆⋅𖤓⋅⋆ ──── ⋆⋅𖤓⋅⋆ ──── ⋆⋅𖤓⋅⋆ ── </h1>
