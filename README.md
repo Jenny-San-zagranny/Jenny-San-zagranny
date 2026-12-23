@@ -7,7 +7,7 @@ I like Bunnies hehwhewhehwehwehweh
 ![gif alt](https://github.com/Jenny-San-zagranny/Test-okok/blob/d9f70d75ac62ac2d035b12113b4f5e15ea20300d/download.gif)
 
 <dl>Ello!! Feel free to chat i am mostly afk or doomscrolling err..</dl>
-</dl>Fandoms:- PJSK, CRK, DRP, RGV, ALNST, TADC, DW, Trypolgy (Idk if thats even a fandom-), DDLC, And a lot more idk </dL>
+</dl>Fandoms:- PJSK, CRK, DRP, RGV, ALNST, TADC, DW, Trypolgy (Idk if thats even a fandom-), DDLC, KNY, SLP And a lot more idk </dL>
 
 <dl>𝚙𝚛𝚗𝚜: 𝚂𝚑𝚎/𝚝𝚑𝚎𝚢</dl>
 
